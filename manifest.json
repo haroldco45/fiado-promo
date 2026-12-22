@@ -1,7 +1,7 @@
 {
   "name": "Fiado para tenderos",
   "short_name": "Fiado",
-  "description": "Conozca Fiado, el cuaderno digital del tendero. Gratis.",
+  "description": "Conozca Fiado, el cuaderno digital del tendero. 15 días de prueba gratis.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

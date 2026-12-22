@@ -11,12 +11,12 @@ Página para promover el uso de **Fiado, cuaderno digital del tendero**
 - Botón para reenviar la app a otro tendero por WhatsApp.
 - Preguntas frecuentes, botón flotante de WhatsApp (311 770 0431).
 - PWA: manifest.json, service worker e instalación.
-- Vista previa para WhatsApp/Facebook (og-image.jpg, 1200×630).
+- Vista previa para WhatsApp/Facebook (og-fiado-15-dias.jpg, 1200×630).
 
 ## Archivos (todos en la raíz del repo)
 ```
 index.html
-og-image.jpg
+og-fiado-15-dias.jpg
 manifest.json
 sw.js
 icon-192.png
@@ -29,7 +29,7 @@ README.md
 2. En Netlify: Add new site → Import from GitHub → `fiado-promo`.
 3. En Site settings → Change site name, póngale `fiado-promo`,
    para que quede en https://fiado-promo.netlify.app/
-4. Verifique que abra https://fiado-promo.netlify.app/og-image.jpg
+4. Verifique que abra https://fiado-promo.netlify.app/og-fiado-15-dias.jpg
 
 Si usa otra dirección, cambie `https://fiado-promo.netlify.app/` en las
 etiquetas `og:` y `twitter:` del `index.html` (buscar y reemplazar).
